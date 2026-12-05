@@ -1,0 +1,41 @@
+# ============================================================
+# ASD Multimodal Project — Python Dependencies
+# Tested with Python 3.10 / CUDA 11.8
+# ============================================================
+
+# Core
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# PyTorch Geometric (graph neural networks)
+torch-geometric>=2.3.0
+torch-scatter>=2.1.1
+torch-sparse>=0.6.17
+
+# HuggingFace (VideoMAE)
+transformers>=4.35.0
+timm>=0.9.0
+
+# Data / numerics
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+nibabel>=5.0.0          # fMRI NIfTI reading
+nilearn>=0.10.0         # fMRI connectivity
+
+# Video
+opencv-python>=4.8.0
+ffmpeg-python>=0.2.0
+decord>=0.6.0           # fast video decoding
+
+# Visualization / logging
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tensorboard>=2.14.0
+tqdm>=4.65.0
+
+# Utilities
+PyYAML>=6.0
+einops>=0.7.0
